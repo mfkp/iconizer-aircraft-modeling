@@ -50,3 +50,7 @@ Scripts are run with your aircraft workspace (one folder per ICAO type) as the w
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). In short: after a build, run `/iconizer-aircraft-modeling:add-finding`, review the diff, and open a pull request (from a fork if you do not have write access). This repo is public: never commit drawings, photos, GLBs, session ids or personal data.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Contributions are accepted under the same license.

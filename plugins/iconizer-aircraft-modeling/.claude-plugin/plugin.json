@@ -1,7 +1,15 @@
 {
   "name": "iconizer-aircraft-modeling",
   "description": "Shared, contributor-maintained guidance, recipes and helper scripts for building aircraft icons and 3D models with the iconizer (Airframe) MCP and publishing them to adsb.win.",
-  "author": { "name": "mfkp" },
+  "author": {
+    "name": "mfkp"
+  },
   "repository": "https://github.com/mfkp/iconizer-aircraft-modeling",
-  "keywords": ["iconizer", "aircraft", "3d-model", "adsb"]
+  "license": "MIT",
+  "keywords": [
+    "iconizer",
+    "aircraft",
+    "3d-model",
+    "adsb"
+  ]
 }
