@@ -4,16 +4,7 @@ A Claude Code plugin with a shared skill for building aircraft icons and 3D mode
 
 ## Install
 
-This repo is private, so Claude Code needs git access to it without prompting:
-
-```sh
-gh auth login          # once, with an account that can read this repo
-gh auth setup-git      # lets git (and Claude Code) use that login over HTTPS
-```
-
-(An SSH key loaded in ssh-agent without a passphrase also works.)
-
-Then, in Claude Code:
+In Claude Code:
 
 ```
 /plugin marketplace add mfkp/iconizer-aircraft-modeling
@@ -27,7 +18,7 @@ You also need the iconizer MCP server connected in Claude Code. The skill loads 
 The plugin has no fixed version, so updates follow new commits on `main`.
 
 - Manual: `/plugin marketplace update iconizer-aircraft-modeling`, then update the plugin from `/plugin` (Installed) and run `/reload-plugins`.
-- Automatic: enable auto-update for this marketplace under `/plugin` → Marketplaces (off by default for private marketplaces; it needs the non-interactive git access above).
+- Automatic: enable auto-update for this marketplace under `/plugin` → Marketplaces (off by default for third-party marketplaces).
 
 Optional, for a shared aircraft workspace repo: commit this to its `.claude/settings.json` so collaborators are offered the marketplace when they trust the folder (each still runs the install command once):
 
@@ -58,4 +49,4 @@ Scripts are run with your aircraft workspace (one folder per ICAO type) as the w
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). In short: after a build, run `/iconizer-aircraft-modeling:add-finding`, review the diff, and open a pull request. Never commit drawings, photos, GLBs, session ids or personal data.
+See [CONTRIBUTING.md](CONTRIBUTING.md). In short: after a build, run `/iconizer-aircraft-modeling:add-finding`, review the diff, and open a pull request (from a fork if you do not have write access). This repo is public: never commit drawings, photos, GLBs, session ids or personal data.

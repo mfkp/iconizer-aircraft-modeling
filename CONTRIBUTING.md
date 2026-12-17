@@ -5,7 +5,7 @@ Every finding here came from a real build. Keep it that way: contribute what you
 ## How
 
 1. After a model is published (or when you hit a new bug or workaround), run `/iconizer-aircraft-modeling:add-finding [ICAO or topic]` in the session that did the work. It drafts the edit and opens a PR from a `finding/<topic>` branch after you approve the diff.
-2. Or edit by hand on a branch and open a PR. Do not push to `main`.
+2. Or edit by hand on a branch and open a PR. Do not push to `main`. Without write access, fork the repo (`gh repo fork mfkp/iconizer-aircraft-modeling --clone`) and open the PR from your fork.
 3. A maintainer reviews and merges. Users pick it up on their next plugin update.
 
 ## Where things go
@@ -30,7 +30,7 @@ Keep `SKILL.md` short (it loads on every use). Put detail in the references.
 - If new evidence contradicts a line, change the line and give the evidence. Do not leave both versions.
 - Give numbers in metres or ratios. Pixel numbers only with their px/m.
 - When an iconizer bug is fixed, update its row and remove workarounds that are no longer needed.
-- No session ids, outbox ids, local paths, user names, emails, tokens.
+- The repo is public. No session ids, outbox ids, local paths, user names, emails, tokens.
 - No drawings, photos, GLBs or other third-party files. Manufacturer drawings carry their owners' copyright.
 - Scripts: Python 3 + Pillow only, no hard-coded paths (use the working directory or `ICONIZER_WORKSPACE`), and test them on a real model before committing.
 
