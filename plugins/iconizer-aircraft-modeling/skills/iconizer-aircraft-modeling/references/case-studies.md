@@ -1,0 +1,65 @@
+# Case studies (per-aircraft findings)
+
+Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
+
+## Legacy 600 (E35L)
+Twin rear-engine bizjet, T-tail. Drawing: 770 x 455 ERJ 135 raster (sister type) plus Legacy photos.
+- Front view 7.8% larger than the top and overlapping its crop; re-laid at 40 px/m. The side scale came from the fin-top bullet (the aftmost feature in both views), not the stabilizer tip.
+- Belly-to-ground looked 0.47 m different between side and front until fairing was compared with fairing.
+- Legacy winglets drawn on from photos, canted to make the catalog span. Ventral strakes, belly fairing and flap-track fairings from photos.
+- Nose disc fixed by tiny first stations (0.3/0.6/1.1 px). Winglet plate gap fixed by extending the plate root 3 px along its line.
+- Dumbbell tyres built 7% small with the usual 1/1.08 pre-scale; unscaled was right.
+- Main leg tops at the front trace's wing mid-height poked through the upper surface at 61% chord; lowered 0.13 m.
+- User feedback on nacelles: taper like photos; inlets larger (lip widened first, cut r 0.52 m); centred, not high; round lip ring instead of a fat oval.
+
+## King Air 350 (B350)
+Twin turboprop, T-tail. the-blueprints.com raster.
+- Side view drawn 2.2% small and front tilted 0.5 deg: abandoned the first session and re-laid. `view_set_offset` rotation can level a view, but scale cannot be fixed in a session.
+- T-tail drawn too tall in the front view clipped at the entered height; lowering only those outline points fixed it.
+- Dorsal fillet as a constant-width CSG plate ending inside the fin. Chin intakes in one deep nacelle loft plus a cut. Props from the spinner (`bladeOutline` starting inside the spinner). Gear sets with twin mains worked.
+
+## G650 (GLF6)
+Twin rear-engine bizjet. Blueprint poster, gear-up side view.
+- Inverted the poster (threshold about 105); gear drawn on from photo stations using window pitch as a ruler.
+- Canted winglets as flat CSG plates after loft versions gapped or built lumpy tops. Fin-top cap as a separate teardrop z-loft.
+- A lip centred 3 px above the body made the inlet look high: keep lip stations on the body axis. Rotor depth 0 = model mid-length, about 1 m per unit.
+- Gear-set test rejected (single wheels, vertical legs, no retraction).
+
+## An-12 (AN12)
+Four-turboprop. Low-res GIF with a squashed top view.
+- Per-view scales resampled to 30 px/m. Drawn prop discs erased and the wing band rebuilt.
+- HF antenna wires as round NURBS tubes. Prop blades from `bladeOutline`; `trapezoid` ignores `tipRatio`.
+- Human-edited outlines cannot be read back (B9).
+
+## A300-600, A350-1000, A340-300, A310 (A306, A35K, A343, A310)
+Airbus DWGs (mm, 1:1), built in parallel by one agent each.
+- Folder named A30B held an A300-600 DWG: check the ICAO against the drawing.
+- Flat CSG arrowhead wingtip fences at the rear of the tip; canted A340 winglets buried on slanted tips; A350 sharklet folded into the wing loft.
+- Gear drawn onto the A310 from the Airbus AC document. Height mismatches handled by waiver (A306) or entering the drawing height with approval (A343).
+
+## 737 family (B734, B736, B737, B738, B739, B37M, B38M, B733, B735)
+- B738 built from the winglets drawing under the plain catalog type (winglet span). Parts mapped from B739 with one linear map per view and region.
+- Blended winglets: two-piece arc + blade with matched NACA sections; a small joint remains (iconizer limit).
+- B736: airfoil fin and tailplane with thin front traces (drawn twice too thick); low dorsal fillet as a Bezier; side-view gear drawn 0.35 m long (raised to match the front). Engine station disagreed between views by 1.1 m: check against gear stations and a sibling drawing.
+- B739: built nacelles sat 0.5 m higher than their traces; measure the built nacelle before cutting. Oblique screenshots misled the cut placement twice.
+- B737: a long continuous forebody built a 0.64 m flat end; a tiny finite first section fixed it.
+- B37M: tyres snapped to staggered positions until the axle became a narrow spine with end blocks buried in the tyres.
+
+## 747 and 777 family (B742, B743, B744, B748, B772, B773, B77L, B77W, B779)
+- B779: render over 16 MP was refused by the review page; cropped and restarted.
+- B744: nose cap must share the fuselage `loftProfile`; dimension lines in the PNG erased per view. 18 tyres plus four fans took it to 1.6 MB.
+- B742: one continuous nose loft beat cap + tip lofts; a short separate lip loft gave rounded inlet shoulders.
+- B773: a leaking flood fill built a hollow fuselage with no warning; compare outline area with the silhouette. Cowl, core and plug as separate lofts.
+- B772: a CSG strut with 1.7 px overlap built 13 px forward (B4); start legs 20-25 px inside the body.
+
+## 707, 727, 757, 767, DC-10, MD-11, MD-90 and others (B701, B703, B721, B722, B752, B753, B762, B763, B764, DC10, MD11, MD90)
+- B701: complex tyre attachment and rotor calibration findings; CSG horizontal tail accepted as a disclosed exception after NURBS built unequal tips.
+- B753: `flip: true` lost a spinner cone; `flip: false` with opposite directions fixed it and became the default.
+- B762: half outlines with `symmetric: true` built open edges (B19).
+- DC10: built nacelle positions went stale after an unrelated pylon edit; a CSG plate with top + side + front traces made every build fail with a server error.
+- B721: a support roof inside the inlet showed as prongs from a close angle; check supports through the whole cavity.
+
+## P-180 Avanti (P180)
+Canard twin pusher, T-tail. No-gear clean drawing.
+- Gear composited from a low-res gear-down drawing. Pusher props `flip: true` with opposite directions, negative depth.
+- `retractable` gear did not keep stubs out of the icon; two negative parts with top traces placed above the model did (a deliberate B5 exploit, with the user's go-ahead).

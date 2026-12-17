@@ -1,0 +1,14 @@
+{
+  "name": "iconizer-aircraft-modeling",
+  "description": "Shared skill, references and scripts for building aircraft models with the iconizer MCP.",
+  "owner": {
+    "name": "mfkp"
+  },
+  "plugins": [
+    {
+      "name": "iconizer-aircraft-modeling",
+      "source": "./plugins/iconizer-aircraft-modeling",
+      "description": "Skill, references and scripts for building aircraft models with the iconizer MCP."
+    }
+  ]
+}

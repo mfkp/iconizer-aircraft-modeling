@@ -1,0 +1,14 @@
+{
+  "model": "<ICAO>",
+  "name": "<aircraft name>",
+  "session": "<session id>",
+  "revision": 0,
+  "outbox": "<o_...>",
+  "sent": ["svg", "glb", "plens"],
+  "liveGlb": "https://cdn.adsb.win/glb/<ICAO>/<file>.glb",
+  "verified": "<YYYY-MM-DD>",
+  "glbBytes": 0,
+  "triangles": 0,
+  "boundsMetres": {"span": 0, "height": 0, "length": 0},
+  "dimensionsEntered": {"length": 0, "span": 0, "height": 0}
+}

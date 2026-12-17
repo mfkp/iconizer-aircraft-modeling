@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+# never commit third-party or model files
+*.dwg
+*.dxf
+*.glb
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.pdf
