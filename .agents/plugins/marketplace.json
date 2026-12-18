@@ -1,0 +1,20 @@
+{
+  "name": "iconizer-aircraft-modeling",
+  "interface": {
+    "displayName": "Iconizer aircraft modeling"
+  },
+  "plugins": [
+    {
+      "name": "iconizer-aircraft-modeling",
+      "source": {
+        "source": "local",
+        "path": "./plugins/iconizer-aircraft-modeling"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}

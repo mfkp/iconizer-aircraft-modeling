@@ -4,7 +4,7 @@ Every finding here came from a real build. Keep it that way: contribute what you
 
 ## How
 
-1. After a model is published (or when you hit a new bug or workaround), run `/iconizer-aircraft-modeling:add-finding [ICAO or topic]` in the session that did the work. It drafts the edit and opens a PR from a `finding/<topic>` branch after you approve the diff.
+1. After a model is published (or when you hit a new bug or workaround), use the session that did the work. Ask Codex to “Use the iconizer-aircraft-modeling skill to draft a finding for [ICAO or topic]” or run `/iconizer-aircraft-modeling:add-finding [ICAO or topic]` in Claude Code. It drafts the edit and opens a PR from a `finding/<topic>` branch after you approve the diff.
 2. Or edit by hand on a branch and open a PR. Do not push to `main`. Without write access, fork the repo (`gh repo fork mfkp/iconizer-aircraft-modeling --clone`) and open the PR from your fork.
 3. A maintainer reviews and merges. Users pick it up on their next plugin update.
 
@@ -39,4 +39,14 @@ Before pushing, validate the manifests:
 ```sh
 claude plugin validate .
 claude plugin validate ./plugins/iconizer-aircraft-modeling
+```
+
+Test the Codex installation from the repository root in an isolated configuration:
+
+```sh
+(
+  export CODEX_HOME="$(mktemp -d)"
+  codex plugin marketplace add "$PWD" &&
+  codex plugin add iconizer-aircraft-modeling@iconizer-aircraft-modeling
+)
 ```

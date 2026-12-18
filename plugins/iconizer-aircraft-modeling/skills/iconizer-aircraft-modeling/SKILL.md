@@ -1,7 +1,6 @@
 ---
 name: iconizer-aircraft-modeling
-description: Build aircraft icons and 3D models with the iconizer (Airframe) MCP, from a three-view drawing and reference photos through the seven human-approved steps to publishing on adsb.win. Recipes for fuselages, noses, wings, winglets, tails, nacelles, inlet cuts, fans and landing gear, plus known iconizer bugs and per-aircraft findings from published models.
-when_to_use: Use whenever working with the iconizer MCP (session_create, part_add, rotor_add, model_build, publish_prepare...), preparing a three-view drawing for iconizer, or answering questions about building, fixing or publishing an aircraft model for adsb.win.
+description: Build aircraft icons and 3D models with the iconizer (Airframe) MCP, from a three-view drawing and reference photos through the seven human-approved steps to publishing on adsb.win. Recipes for fuselages, noses, wings, winglets, tails, nacelles, inlet cuts, fans and landing gear, plus known iconizer bugs and per-aircraft findings from published models. Use to draft Iconizer findings for contribution or whenever working with the iconizer MCP (session_create, part_add, rotor_add, model_build, publish_prepare...), preparing a three-view drawing for iconizer, or answering questions about building, fixing or publishing an aircraft model for adsb.win.
 ---
 
 # Iconizer aircraft modeling
@@ -19,9 +18,11 @@ Shared, contributor-maintained guidance for building aircraft models with the ic
 
 ## Working setup
 
+Live operations require a separate Iconizer MCP connection. If tools are unavailable, say so and continue with offline preparation or checks where possible.
+
 Keep one folder per aircraft, named by ICAO type, in the user's workspace: the drawing, reference photos, and a `work/` folder with one generator script per step that writes the exact part payloads (iconizer has no tool to read back what changed, so your scripts are the record). Use `templates/model-README.md` for the build record. Move the folder to `_completed/` once the model is live.
 
-Scripts in `${CLAUDE_SKILL_DIR}/scripts/` (run them with the user's workspace as the working directory, with `python3 -I` when they read downloaded files):
+Scripts in `scripts/` are relative to this SKILL.md (run them with the user's workspace as the working directory, with `python3 -I` when they read downloaded files):
 
 | Script | Use |
 | --- | --- |
@@ -80,4 +81,4 @@ Give each approval request a summary of what changed, what was measured (numbers
 
 ## Contributing
 
-After a model is published, or when you hit a new bug or workaround, run `/iconizer-aircraft-modeling:add-finding` to draft the change to these references and a case-study entry. Keep findings general (no session ids, local paths, outbox ids or personal data), say whether a finding is a measured rule or a one-session observation, and never commit drawings or photos (they belong to third parties).
+After a model is published, or when you hit a new bug or workaround, follow [the contribution procedure](references/add-finding.md) to draft the change to these references and a case-study entry. Keep findings general (no session ids, local paths, outbox ids or personal data), say whether a finding is a measured rule or a one-session observation, and never commit drawings or photos (they belong to third parties).

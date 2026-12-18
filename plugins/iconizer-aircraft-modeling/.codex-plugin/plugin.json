@@ -1,0 +1,9 @@
+{
+  "name": "iconizer-aircraft-modeling",
+  "description": "Build aircraft icons and 3D models with the Iconizer MCP and human review at every step.",
+  "skills": "./skills/",
+  "license": "MIT",
+  "interface": {
+    "displayName": "Iconizer aircraft modeling"
+  }
+}
