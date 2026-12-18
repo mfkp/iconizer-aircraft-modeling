@@ -2,6 +2,16 @@
 
 Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
 
+## Dash 8-300 (DH8C)
+High-wing twin turboprop, T-tail. Drawing: 770 x 455 airline raster of the Dash 8-100/200 (sister type) plus -300 photos.
+- The drawing measured about 21.5 m long and 24.3 m span at the 2.69 m fuselage scale. Re-laid at 30 px/m as a -300: plugs of 2.35 m ahead of and 1.08 m behind the wing (split from a side photo; gives a 10.0 m wheelbase), outer wings stretched x1.096. Front prop discs erased and the wing edges bridged from original columns.
+- The drawing's heights were about 7% larger than its lengths in both side and front; the fuselage followed the published 2.69 m diameter instead.
+- Nacelle side shape from photos (the drawing showed a spindle). User rounds: no protruding scoop, an upright cowl face for a flush spinner, a squarer section so the chin mouth spans most of the face.
+- Wing-root fairing took five rounds: long hump, box, short flared fillet, slimmer fillet, smoothed back. The final fillet is in surfaces.md.
+- Flap-track fairings as rounded NURBS pods, not CSG plates (user, from an underside photo).
+- Props: shaft as spinner backplate to clear the cowl face. Chin mouths as NURBS negatives (CSG ovals collapsed to hexagons).
+- File 1.21 MB with 18,268 triangles.
+
 ## Legacy 600 (E35L)
 Twin rear-engine bizjet, T-tail. Drawing: 770 x 455 ERJ 135 raster (sister type) plus Legacy photos.
 - Front view 7.8% larger than the top and overlapping its crop; re-laid at 40 px/m. The side scale came from the fin-top bullet (the aftmost feature in both views), not the stabilizer tip.

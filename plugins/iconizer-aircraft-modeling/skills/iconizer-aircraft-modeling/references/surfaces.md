@@ -4,13 +4,14 @@ Use NURBS for the fuselage, wings, tail, nacelles and nose. Keep CSG for small f
 
 ## Inflation
 
-- NURBS lofts build larger than their traces (B14). Fuselages about 5-6%: pre-scale half-widths and side half-heights about each station's own mid-line by 1/1.055. Nacelles, caps and fairings by 1/1.03-1/1.055. Front traces have no effect on a z-loft once top and side exist.
+- NURBS lofts usually build larger than their traces (B14). Fuselages about 5-6%: pre-scale half-widths and side half-heights about each station's own mid-line by 1/1.055. Nacelles, caps and fairings by 1/1.03-1/1.055. Front traces have no effect on a z-loft once top and side exist.
+- Not always: on DH8C the fuselage built its width exactly as traced and its depth only 1.6% over, so the 1/1.055 pre-scale left it 5% thin (2.54 m for 2.69 m); its nacelles and fairings also built at trace size. Build once, measure the part bounds, then set the pre-scale per axis.
 - Lofts build a few px past their ends and tips overshoot: keep extreme points about 1.5 px inside the outline. Wing tips can also end short of their trace (E35L: 0.03 m): measure the built tip before attaching anything to it.
 - Measure at several stations; the effect is closer to a fixed offset and relatively stronger on narrow sections.
 
 ## Fuselage and nose
 
-- NURBS, `loftAxis: z`, full-width top trace, `symmetric: false`. Circular fuselages need no `loftProfile`; pear sections need one (front-view pixels, flip its Y). Validate a custom profile's full circumference.
+- NURBS, `loftAxis: z`, full-width top trace, `symmetric: false`. Circular fuselages need no `loftProfile`; pear sections need one (front-view pixels, flip its Y). The flip applies to every z-loft `loftProfile` (nacelles and fairings too): an unflipped fairing section on DH8C built its wide rim at the keel as a skirt. Validate a custom profile's full circumference.
 - Build the cockpit into the side trace. No separate canopy, no cut windows.
 - Rings sit at `A + (0.0015 + k/47 * 0.997) * (E - A)` (A, E = normalized trace ends): ring 1 is just behind the tip, ring 2 about 2% of the length later. The trace value at ring 1 sets the flat disc seen head-on. Shrink the first three stations to fractions of a pixel (E35L: 0.3 / 0.6 / 1.1 px half-width gave a point; 0.6 / 1.5 / 3 px gave a 0.17 m disc). The nose becomes slightly more pointed; say so.
 - Check the nose zoomed straight ahead. Side and iso views miss flat tips.
@@ -46,6 +47,8 @@ Use NURBS for the fuselage, wings, tail, nacelles and nose. Keep CSG for small f
 
 - Belly (wing-body) fairing: NURBS `nacelle`, `loftAxis: z`, `symmetric: false`, full-width top trace, side trace whose top edge is buried in the fuselage; ends rise into the belly; rounded plan front. It can only be added in step 4, and the fuselage trace cannot fake it (it stretches the whole section).
 - Flap-track fairings: CSG `fin`, `symmetric: true`, one part per station, from 45% chord to 30% chord behind the trailing edge, deepest at the trailing edge, pointed tail, top edge buried about 6 px in the wing. They show in the top-down icon as thin sticks.
+- Where photos show slim rounded pods instead (Dash 8), the CSG plate reads as a tall angular strake: use NURBS `nacelle` z-loft teardrops, `symmetric: true`, about 0.30 m diameter, from 40% chord to 25% chord behind the trailing edge, top 0.08-0.1 m into the wing (DH8C: left and right built equal, about 70 KB per pair).
+- High-wing root fillet (DH8C, five user rounds): a short NURBS `nacelle` z-loft around the wing root only, from about 0.4 m ahead of the root leading edge to about 2 m behind the trailing edge. It is widest (about 1.1x the fuselage width) under the wing, with a fillet `loftProfile`: a domed top hidden in the wing, concave sides that meet the fuselage almost tangentially about 0.25 m below the wing, and a keel deep inside the fuselage. The aft taper eases the top down onto the crown. A full-length hump, a flat-topped box section or a plain ellipse all read as a blob or a side blister.
 - Ventral strakes: CSG `fin`, `symmetric: true`, `roundness: 0`, top + side + front traces; the front strip must start at the centre line where the tail cone is narrow, or the root floats.
 - Wingtip fences: thin flat CSG plate at the rear of the tip (A306).
 - A CSG plate with all three traces once made every build return "Internal Server Error" (DC10); the same plate with side + front only built. CSG plates without a top trace built arrow shapes elsewhere (P180). Try, and fall back.

@@ -12,6 +12,7 @@
 - The first ring of a single nacelle loft is a flat face. Either carry the lip in the same loft (lip ring about 0.95 of the body, easing out) or add a short separate lip loft whose first radius sits inside the cut and whose rear tucks inside the cowl. A lip that stays constant and ends inside a growing body builds a groove.
 - Engine rear: fan cowl plus a narrower core cowl plus a pointed plug as separate lofts reads better than one tapered loft.
 - Turboprop chin intakes: one nacelle loft whose front runs deep below the spinner axis, plus a negative mouth cut. Separate scoop lofts did not blend.
+- Turboprop cowl front (DH8C): make the loft's flat first ring an upright cowl face with the top and bottom lines level up to it, and sit the spinner base flush on it. Users rejected a face slanting forward-down and a scoop protruding ahead of the face. Square the section (superellipse n about 4) and widen the face to about 0.94 of the nacelle width so the lower face holds a mouth about 80% of its width.
 
 ## Pylons
 
@@ -45,10 +46,12 @@
 - Spin and cones: `flip: true` lost the forward spinner cone on several models. Use `flip: false` on both rotors with opposite `direction` (+1 / -1), check both cones in oblique `model_view` focus renders after the cuts, and ask the human to check Spin. Pusher props use `flip: true` on both with opposite directions.
 - Fans are invisible until the inlet cuts exist; hiding nacelles to look is refused on fit grounds.
 - Props: `bladeOutline` in front-view pixels from the rotor centre for slim blades; start it inside the spinner. `trapezoid` ignores `tipRatio`; `paddle` ignores `chord`.
+- Blades attach at the rotor's mount plane. With the spinner flush on a cowl face, 45 deg blades cut about 0.1 m into the face. Set `shaftLength` about 0.2 m with `shaftRadius` equal to `hubBaseRadius`: the shaft reads as the spinner's cylindrical back, still flush, and the blades move forward of the face. Shorten `capHeight` by the same amount to keep the spinner tip (DH8C).
 
 ## Inlet cuts (step 6)
 
-- CSG `negative`, side and front traces only. Never give a negative part a top trace (B5: the icon subtracts it).
+- CSG `negative`, side and front traces only. Never give a CSG negative a top trace (B5: the icon subtracts it).
+- Small openings cannot be round in CSG: under about 10 px tall, the 1.5 px simplification collapses round ends to single points (a hexagon). A chamfered rectangle is the best CSG shape. For a smooth oval or rounded-rectangle mouth use a NURBS `negative`, `loftAxis: z`, with a `loftProfile` (ellipse, or superellipse n 4 for a rounded rectangle; 24-32 points, Y flipped) and top + side rectangles. On DH8C the top trace lay inside the nacelle's plan and the `model_view` icon SVG was byte-identical before and after (no B5 notch); compare the icon each time.
 - Front circle sides: the most N with `r * (1 - cos(360/N)) > 1.5` px (r 19 px: 15; r 20.75 px: 16; r 38.5 px: 22). Denser circles simplify to rough polygons.
 - Side trace: from just ahead of the lip to a back wall behind the fan blades and ahead of the pylon start and any other part's face.
 - Cut radius is limited by the lip, not the body: keep the lip ring at least 3-4 px outside the cut radius all round, on the narrow axis of an oval too. To enlarge an inlet, widen the lip in step 4 first, then the fan (step 5), then the cut (step 6). A reference front photo gives the target ratio (bizjet: opening about 77-80% of cowl width).

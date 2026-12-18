@@ -5,7 +5,7 @@
 - Every tyre is a true 24-point circle: a NURBS `gear` part with `loftAxis: x` and a 24-point circular `loftProfile` (`scripts/loft_helpers.py` `CIRC`). Never a CSG circle (it simplifies to an octagon at 1.5 px tolerance).
 - Dumbbell loft per axle: top and front traces drawn as tyre, narrow neck, tyre, lined up with the ring stations. Twins need a clear gap below the axle head-on.
 - Off-centre pairs: `symmetric: true` with one side drawn. Centre-line pairs (nose twins): `symmetric: false` with the full width. Never `symmetric: false` on an off-centre x-loft tyre (fell back to CSG and halted).
-- Tyre overshoot varies: some sessions built dumbbells 7-12% large, E35L built them 7% small with a 1/1.08 pre-scale. Build once unscaled, measure the part bounds, then correct.
+- Tyre overshoot varies: some sessions built dumbbells 7-12% large, E35L built them 7% small with a 1/1.08 pre-scale, DH8C built them unscaled at exactly the target diameter. Build once unscaled, measure the part bounds, then correct.
 - Dumbbell inner faces taper into cones. Per-tyre lofts joined by a short CSG hub stub give flat faces at about 9-55 KB per pair.
 - Set each view's trace size separately so the tyre is equally tall and long in metres. All tyres sit on one ground line, even if the drawing shows the nose wheel higher.
 
