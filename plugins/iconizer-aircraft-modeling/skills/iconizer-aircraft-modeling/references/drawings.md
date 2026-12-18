@@ -11,7 +11,7 @@ iconizer accepts PNG, JPEG or WebP, and the human uploads each drawing through t
 ## Check the drawing against the catalog first
 
 1. `codex_lookup <ICAO>` for catalog length, span, height and variants.
-2. Check the drawing is the right type. A folder may hold a sister type (A30B held an A300-600; E35L held an ERJ 135). Ask before building, and tell the user which parts will follow photos instead of the drawing.
+2. Check the drawing is the right type. A folder may hold a sister type (A30B held an A300-600; E35L held an ERJ 135; DH8C held a Dash 8-100/200). Ask before building, and tell the user which parts will follow photos instead of the drawing. A shorter sister can be re-laid as the stretch: insert fuselage plugs ahead of and behind the wing (split from a near-side-on photo, checked against the resulting wheelbase) and stretch the outer wings to the catalog span. Type certificate data sheets (for example EASA TCDS, "Dimensions" and "Wheels and Tires") give span, length, height, prop diameter and tyre sizes per series; downloaded PDFs extract with `pdftotext`.
 3. Measure each view's px/m on both axes from features visible in two views (length nose to the same aftmost feature, span, fuselage width, tailplane span, nacelle spacing). Low-res and blueprint rasters often have per-view scale errors (AN12: top squashed; B350: side 2.2% small and front tilted 0.5 deg; E35L: front 7.8% large).
 4. Compare belly-to-ground (or fairing-to-ground) in side and front views, matching like with like. A mismatch moves the wing relative to the fuselage.
 5. Check the front view is level (wingtip rows) and symmetric about the fin.
