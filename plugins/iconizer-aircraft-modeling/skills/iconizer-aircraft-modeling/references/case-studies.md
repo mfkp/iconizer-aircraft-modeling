@@ -2,6 +2,13 @@
 
 Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
 
+## Dash 8-Q400 (DH8D)
+High-wing twin turboprop, T-tail. Airline raster re-laid at 40 px/m. One build forked from the Dash 8-300.
+- Assigning a different-size drawing to all three views cleared the part traces but left 16 part records and the hidden main model setting. The builder reported no shared volume even after the primary surfaces were retraced and rendered individually. After the owner removed the 12 empty records and changed visibility, the combined build succeeded. Check both the part table and hidden classes before rebuilding a fork.
+- Side and underside photos showed two canted strakes aft of the main gear. A mirrored CSG fin about 3.6 m long reproduced the pair.
+- Lowering the wing-root fairing crown into the wing and narrowing its shoulders removed a hump visible head-on. Some faceting remained under the wing.
+- Rounded oblong chin cuts about 0.78 × 0.34 m used separate NURBS negatives. The top-down SVG stayed byte-identical. The recesses were clearer obliquely than head-on.
+
 ## Dash 8-300 (DH8C)
 High-wing twin turboprop, T-tail. Drawing: 770 x 455 airline raster of the Dash 8-100/200 (sister type) plus -300 photos.
 - The drawing measured about 21.5 m long and 24.3 m span at the 2.69 m fuselage scale. Re-laid at 30 px/m as a -300: plugs of 2.35 m ahead of and 1.08 m behind the wing (split from a side photo; gives a 10.0 m wheelbase), outer wings stretched x1.096. Front prop discs erased and the wing edges bridged from original columns.
