@@ -2,6 +2,13 @@
 
 Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
 
+## Dash 8-200 (DH8B)
+High-wing twin turboprop with a T-tail, retraced from a short-body airline raster at 40 px/m.
+- After a fork and drawing change, the builder reported no shared volume even with all empty part records removed. The main model was hidden and no parts existed. Showing the main model alone produced a closed hull from exactly the same outlines. Check visibility before retracing. In this case the control became available to the agent at Step 3.
+- After adding the primary parts and a temporary nose strut, hiding the main model again worked. The unscaled fuselage built 2.688 m wide against a 2.69 m target.
+- Unscaled twin-wheel lofts built 0.788 m main and 0.457 m nose tyres, both on the ground. The measured wheelbase was 7.95 m.
+- Rounded oblong NURBS chin cuts about 0.72 × 0.32 m left the icon SVG byte-identical. Oblique views revealed the openings more clearly than head-on views.
+
 ## Dash 8-Q400 (DH8D)
 High-wing twin turboprop, T-tail. Airline raster re-laid at 40 px/m. One build forked from the Dash 8-300.
 - Assigning a different-size drawing to all three views cleared the part traces but left 16 part records and the hidden main model setting. The builder reported no shared volume even after the primary surfaces were retraced and rendered individually. After the owner removed the 12 empty records and changed visibility, the combined build succeeded. Check both the part table and hidden classes before rebuilding a fork.
