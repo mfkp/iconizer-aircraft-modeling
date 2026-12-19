@@ -2,6 +2,14 @@
 
 Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
 
+## Bombardier Global 7000 (GL7T)
+
+Rear-engine business jet with a T-tail, modeled from a raster three-view and photos.
+
+- Each wing carried six underside strakes. Matching the outboard strakes to the inboard pair gave a consistent length of about 1.42 m and depth of 0.23 m.
+- Rounding the outer nacelle still left a sharp inner inlet edge. A circular lofted cut tapered from a 0.785 m mouth radius to a 0.720 m throat radius over 0.18 m.
+- Both spinner cones remained visible in oblique views. The revised cut preserved the top-down icon and the build had zero open edges.
+
 ## Dash 8-Q400 (DH8D)
 High-wing twin turboprop, T-tail. Airline raster re-laid at 40 px/m. One build forked from the Dash 8-300.
 - Assigning a different-size drawing to all three views cleared the part traces but left 16 part records and the hidden main model setting. The builder reported no shared volume even after the primary surfaces were retraced and rendered individually. After the owner removed the 12 empty records and changed visibility, the combined build succeeded. Check both the part table and hidden classes before rebuilding a fork.
