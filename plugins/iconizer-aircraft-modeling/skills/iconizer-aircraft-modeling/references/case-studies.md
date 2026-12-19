@@ -2,6 +2,15 @@
 
 Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
 
+## RQ-4 Global Hawk (Q4)
+
+Dorsal single engine, long wings and V-tail. Raster three-view supplemented with exterior photos.
+
+- A mirrored horizontal stabilizer pair followed the V-tail cant. Raising the roots 0.38 m and shortening their trailing edges 0.40 m concealed the panels inside the tapered tail deck.
+- Insetting each ventral fin by 0.125 m kept the roots inside the deck at 21 degrees of outward cant. Straightening the leading edge removed a visible wedge.
+- A separate wedge cut angled the intake face 29 degrees aft. The flat-bottomed arch was 1.22 m wide around a 0.88 m fan. These are visual model estimates.
+- A tapered exhaust recess about 2.44 m deep reduced the visible back wall in the rear view.
+
 ## Bombardier Global 7000 (GL7T)
 
 Rear-engine business jet with a T-tail, modeled from a raster three-view and photos.
