@@ -2,6 +2,14 @@
 
 Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
 
+## Dassault Falcon 900EX (F900)
+
+Rear-engined trijet with plain wingtips, modeled from vector artwork and exterior photos.
+
+- A rounded support left a ridge under the center intake. A single continuous loft filled in too much of the space below the lip. A thin web starting just behind the lip and widening aft into the duct matched the side photo more closely.
+- The first center exhaust cut broke through both sides of the tail cone despite a zero open-edge count. Extending the plan trace to the side trace endpoint and retaining about 0.29 m half-width around the 0.21 m radius cut restored the rim. Side and rear oblique views confirmed clearance.
+- Trimming the aft corners of the side pylons before cutting the exhausts kept them clear of the outlet rims.
+
 ## Dassault Falcon 2000EX (F2TH)
 
 Low-wing business jet with twin rear engines. Three-view rendered from legacy Illustrator artwork.
