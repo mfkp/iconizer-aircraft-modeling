@@ -2,6 +2,13 @@
 
 Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
 
+## Rutan 202 Boomerang (BOOM)
+Asymmetric piston twin with an offset boom. Low-resolution three-view raster.
+- The automatic hull split the tailplane. Separate cabin and boom lofts with a continuous asymmetric wing and tailplane eliminated the gap.
+- A front photo revealed twin wheels on both mains where the drawing showed single outlines.
+- Both engines turn the same way according to [the flight report](https://www.planeimpressions.com/post/rutan-model-202-boomerang). Check each type before reversing a rotor.
+- A manually uploaded GLB with embedded paint retained all 15,080 triangles and both rotor nodes. The CDN copy matched byte for byte.
+
 ## Dassault Falcon 900EX (F900)
 
 Rear-engined trijet with plain wingtips, modeled from vector artwork and exterior photos.

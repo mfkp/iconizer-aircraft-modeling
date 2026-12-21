@@ -11,7 +11,7 @@
 ## Before asking for approval (each step) and before submitting
 
 - [ ] Every wheel is round, separated and on the ground line.
-- [ ] Blades visible, inlet rims even with Punch off; both spinner cones forward; opposite rotation (human checks Spin).
+- [ ] Blades visible, inlet rims even with Punch off; both spinner cones forward; rotation directions match the aircraft (human checks Spin).
 - [ ] No flat nose disc, no creases, nothing extruding that belongs to the body; gear legs do not poke through the wing.
 - [ ] Open edges 0, no warnings, size within budget, bounds close to the entered dimensions.
 - [ ] No temporary parts, `hiddenParts` empty, `hideMainModel` true.
