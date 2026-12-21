@@ -10,6 +10,13 @@ Rear-engined trijet with plain wingtips, modeled from vector artwork and exterio
 - The first center exhaust cut broke through both sides of the tail cone despite a zero open-edge count. Extending the plan trace to the side trace endpoint and retaining about 0.29 m half-width around the 0.21 m radius cut restored the rim. Side and rear oblique views confirmed clearance.
 - Trimming the aft corners of the side pylons before cutting the exhausts kept them clear of the outlet rims.
 
+## Dassault Falcon 2000EX (F2TH)
+
+Low-wing business jet with twin rear engines. Three-view rendered from legacy Illustrator artwork.
+- The drawing showed a 19.30 m span without winglets. Used that span for this build and left the 21.4 m catalog entry unchanged.
+- The fin tip skewed despite a mirrored front trace. A 14-point circular profile scaled by the vertical loft produced an elliptical section. All nine sampled rows across the cap shared one midpoint in the overhead render.
+- A rear photo showed open exhausts. Removed projecting plugs, recessed the outlets about 0.96 m and trimmed the pylon corners clear of the rims. Oblique views revealed the depth more clearly than the straight rear view.
+
 ## RQ-4 Global Hawk (Q4)
 
 Dorsal single engine, long wings and V-tail. Raster three-view supplemented with exterior photos.
