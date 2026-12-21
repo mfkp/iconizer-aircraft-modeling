@@ -2,6 +2,13 @@
 
 Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
 
+## Dassault Falcon 2000EX (F2TH)
+
+Low-wing business jet with twin rear engines. Three-view rendered from legacy Illustrator artwork.
+- The drawing showed a 19.30 m span without winglets. Used that span for this build and left the 21.4 m catalog entry unchanged.
+- The fin tip skewed despite a mirrored front trace. A 14-point circular profile scaled by the vertical loft produced an elliptical section. All nine sampled rows across the cap shared one midpoint in the overhead render.
+- A rear photo showed open exhausts. Removed projecting plugs, recessed the outlets about 0.96 m and trimmed the pylon corners clear of the rims. Oblique views revealed the depth more clearly than the straight rear view.
+
 ## RQ-4 Global Hawk (Q4)
 
 Dorsal single engine, long wings and V-tail. Raster three-view supplemented with exterior photos.
