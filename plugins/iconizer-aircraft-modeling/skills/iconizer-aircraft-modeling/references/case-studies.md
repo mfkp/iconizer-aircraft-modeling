@@ -2,6 +2,13 @@
 
 Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
 
+## Dassault Mirage 2000 (MIR2)
+Tailless delta, single jet with paired side intakes. Illustrator EPS three-view and photos.
+- The drawing omitted the external stores. Adding the secondary features, including six stores, dropped front fit from 0.738 to 0.617 and triggered a halt despite zero build warnings. The owner cleared it after review.
+- The short intake fairings pinched into the fuselage too early. Extending both aft by 2.54 m and blending them into the exhaust surround matched the photos more closely.
+- A mirrored camouflage pattern looked artificial. Independent wing patterns and a continuous underside pattern crossing the centre line resolved the symmetry.
+- The published textured GLB matched the local export byte for byte at 1,991,908 bytes and 19,516 triangles.
+
 ## Rutan 202 Boomerang (BOOM)
 Asymmetric piston twin with an offset boom. Low-resolution three-view raster.
 - The automatic hull split the tailplane. Separate cabin and boom lofts with a continuous asymmetric wing and tailplane eliminated the gap.

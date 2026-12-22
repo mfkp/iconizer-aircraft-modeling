@@ -8,6 +8,10 @@
 - Step 7 has no part tools; the size pass means going back (no new approval needed).
 - A CSG pod with no side trace keeps full height to its tail and looks like a block. A CSG fairing shows pointed darts at its ends unless it stays inside the body.
 
+## Embedded textures
+
+- Check each embedded image against the uploader’s 4096 × 4096 limit. MIR2’s 3072 × 7440 atlas failed upload. Splitting it between detail strips, packing the panels side by side and remapping UVs produced a 4096 × 3740 texture that passed. Render both sides to check lettering and seams after repacking.
+
 ## Before asking for approval (each step) and before submitting
 
 - [ ] Every wheel is round, separated and on the ground line.
