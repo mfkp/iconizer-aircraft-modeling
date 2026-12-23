@@ -47,6 +47,7 @@
 - Fans are invisible until the inlet cuts exist; hiding nacelles to look is refused on fit grounds.
 - Props: `bladeOutline` in front-view pixels from the rotor centre for slim blades; start it inside the spinner. `trapezoid` ignores `tipRatio`; `paddle` ignores `chord`.
 - Blades attach at the rotor's mount plane. With the spinner flush on a cowl face, 45 deg blades cut about 0.1 m into the face. Set `shaftLength` about 0.2 m with `shaftRadius` equal to `hubBaseRadius`: the shaft reads as the spinner's cylindrical back, still flush, and the blades move forward of the face. Shorten `capHeight` by the same amount to keep the spinner tip (DH8C).
+- For a tail-mounted pusher, end the fixed fuselage at the spinner mount. Remove any temporary cone when adding the rotor. Check the blade plane against both the fixed tail and the fin tips, then ask the owner to check Spin. The blade plane sat 0.089 m aft of the fixed tail on Q9 and 0.112 m aft on Q1. These distances depend on blade pitch and shape.
 
 ## Inlet cuts (step 6)
 
