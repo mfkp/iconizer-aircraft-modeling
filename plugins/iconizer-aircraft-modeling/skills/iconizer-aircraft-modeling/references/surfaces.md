@@ -13,6 +13,7 @@ Use NURBS for the fuselage, wings, tail, nacelles and nose. Keep CSG for small f
 
 - NURBS, `loftAxis: z`, full-width top trace, `symmetric: false`. Circular fuselages need no `loftProfile`; pear sections need one (front-view pixels, flip its Y). The flip applies to every z-loft `loftProfile` (nacelles and fairings too): an unflipped fairing section on DH8C built its wide rim at the keel as a skirt. Validate a custom profile's full circumference.
 - Build the cockpit into the side trace. No separate canopy, no cut windows.
+- Open cockpits (DUCE): trace the fuselage with a smooth deck, then cut in step 6 with CSG negatives (side + front). First a scoop across the full body width whose floor follows the drawn coaming line, then a narrower, deeper well that leaves a rim. Side fit rose from 0.911 to 0.953. Leave the deck uncut where struts or windscreens stand.
 - Rings sit at `A + (0.0015 + k/47 * 0.997) * (E - A)` (A, E = normalized trace ends): ring 1 is just behind the tip, ring 2 about 2% of the length later. The trace value at ring 1 sets the flat disc seen head-on. Shrink the first three stations to fractions of a pixel (E35L: 0.3 / 0.6 / 1.1 px half-width gave a point; 0.6 / 1.5 / 3 px gave a 0.17 m disc). The nose becomes slightly more pointed; say so.
 - Check the nose zoomed straight ahead. Side and iso views miss flat tips.
 - Separate nose caps or tip lofts tend to show join rings. One continuous nose loft with tiny first sections has worked best (B742, B737, E35L). If a cap is used, it must share the fuselage `loftProfile`, and the fuselage stations must tuck inside it.
@@ -20,7 +21,7 @@ Use NURBS for the fuselage, wings, tail, nacelles and nose. Keep CSG for small f
 
 ## Wings
 
-- NURBS, `symmetric: true`, one half traced in top and front (left halves in both worked even though front is mirrored against top). An airfoil `loftProfile` in side-view coordinates (chord along side x, thickness along side y), shape only.
+- NURBS, `symmetric: true`, one half traced in top and front (left halves in both worked even though front is mirrored against top). An airfoil `loftProfile` in side-view coordinates (chord along side x, thickness along side y), shape only. Flip the Y of a cambered profile as for a z-loft: unflipped, DUCE's wing section built upside down.
 - Sample the trailing edge between flap-track fairing tips, or the trace gets spikes.
 - For a winglet joint, slant the front trace's tip end parallel to the winglet.
 

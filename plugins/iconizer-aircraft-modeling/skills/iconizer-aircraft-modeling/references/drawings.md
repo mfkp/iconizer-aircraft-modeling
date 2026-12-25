@@ -15,6 +15,7 @@ iconizer accepts PNG, JPEG or WebP, and the human uploads each drawing through t
 3. Measure each view's px/m on both axes from features visible in two views (length nose to the same aftmost feature, span, fuselage width, tailplane span, nacelle spacing). Low-res and blueprint rasters often have per-view scale errors (AN12: top squashed; B350: side 2.2% small and front tilted 0.5 deg; E35L: front 7.8% large).
 4. Compare belly-to-ground (or fairing-to-ground) in side and front views, matching like with like. A mismatch moves the wing relative to the fuselage.
 5. Check the front view is level (wingtip rows) and symmetric about the fin.
+6. Check main-gear leg length against photos, above all when the drawing shows wheel pants or the drawn height exceeds the catalog. In a head-on photo compare the leg's vertical-to-lateral ratio: the leg traced from DUCE's drawing gave 1.39 against 0.92-1.03 in the photo, and shortening it 0.35 m brought it to 0.91. The error was only found after step 6.
 
 If anything is off, re-lay: separate the views (connected components, nearest-component ownership for small parts), resample each to one px/m (30-40 px/m works), level the front, and lay the views apart with margins. Record every native scale and offset in a `layout.json`. Example: `scripts/compose_example.py`.
 

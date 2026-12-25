@@ -52,6 +52,7 @@
 
 - `model_view` at 1024 is good to about 0.02-0.06 m per pixel depending on zoom. Overlays hide errors of about 3 px: measure numerically, row by row, or difference against the outline.
 - Measure left and right separately. Bounds and side views show only the larger side.
+- After a cut, compare per-part triangle counts with the build before it. A jump on a neighbouring part can mean the cutter shaved it: a windscreen went from 112 to 136 triangles and back to 112 once the cut moved 0.013 m (DUCE).
 - Equal bounds, triangle counts and GLB sizes do not prove equal geometry. Compare renders or vertices.
 - `model_view` has no free orbit for the human's angles. Rear, underside, top-down icon and Spin need the human (B10).
 - When many agents share a machine, call views one at a time (parallel calls hit "Rate Exceeded"), and use the exact file paths tools return.

@@ -8,7 +8,7 @@ Status as last reported by contributors. Report new bugs to the iconizer maintai
 | B2 | After `publish_prepare` the session stays `active` with no Approve button | Call `workflow_request_approval` by hand |
 | B3 | An edit after queuing leaves the old item marked queued at the older revision | Call `publish_prepare` again |
 | B4 | The build moves a part by about 1.2x the gap to the nearest body vertex when its overlap check fails (lofts, gear) | Check bounds and overlays after every build; overlap parts generously; list holders before the parts they hold |
-| B5 | The top-down icon subtracts every negative part's top trace | CSG negatives: side and front traces only. A NURBS negative needs a top trace; one lying inside the host nacelle's plan left the icon unchanged (DH8C). Compare the icon SVG before and after |
+| B5 | The top-down icon subtracted every negative part's top trace. Possibly fixed: in December 2026 a CSG negative with a top trace, floating above the model, left the icon path unchanged both mirrored and one-sided (DUCE). A cut that meets the model was not retested | CSG negatives still need only side and front traces. A NURBS negative needs a top trace; one lying inside the host nacelle's plan left the icon unchanged (DH8C). Compare the icon SVG before and after. Do not use negatives to mask the icon; see "Keeping gear out of the icon" in gear.md |
 | B6 | Spin preview ignores rpm | Choose rpm without relying on the preview |
 | B7 | `outerRadius` is the hub tip radius (undocumented); a fan radius there gives 0.1 mm blades | See the fan recipe |
 | B8 | `gear` sets do not appear in `model_view` | Use traced gear parts, or ask the human |
