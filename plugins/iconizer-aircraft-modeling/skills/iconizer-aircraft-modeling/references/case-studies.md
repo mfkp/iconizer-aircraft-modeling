@@ -10,6 +10,24 @@ Fixed-gear parasol taildragger with two open cockpits. Low-resolution two-view r
 - The owner asked for deeper cowl inlets: 0.27 m showed the back wall from a front quarter view, 0.40 m did not.
 - The published textured GLB matched the local file byte for byte at 1,279,708 bytes and 13,924 triangles. Prop size, tyre size and Spin were not verified.
 
+## MQ-1 Predator (Q1)
+
+Single pusher with two downward-canted fins and a vertical center fin. Dimensioned MQ-1B raster and photos.
+
+- The MQ-1B sheet gave a 16.84 m span against the catalog's 14.8 m. With owner agreement we used the sheet span. Detection missed both main wheels in front view, making the height 8.6% short. Restoring the legs and wheels resolved the scale mismatch.
+- In a side photo the far canted fin looked like a swept leading edge on the center fin. A second angle showed a rectangle. A constant 0.69 m chord aligned with the outer roots matched the reviewed silhouette.
+- The upright two-blade prop reached 2.422 m above ground while the airframe measured 2.096 m. This triggered a height halt against 2.1 m. The owner accepted the difference and checked Spin.
+- The painted GLB hit a 200,000-vertex upload limit. Summing POSITION counts across primitives gave 208,180 because several materials shared full vertex arrays. Packing only the vertices used by each primitive gave 42,724. The accepted file retained all 17,042 triangles, normals, UVs and rotor metadata.
+- The nose probe looked exaggerated in the top-down icon. Rounding just the exported SVG path preserved the probe in 3D. A fresh export requires reapplying the edit.
+
+## MQ-9 Reaper (Q9)
+
+Single pusher with two raised fins and a ventral fin. Dimensioned raster and photos.
+
+- Removing blades from all three base outlines raised front fit from 84.9% to 92.0%. Side fit fell from 99.7% to 98.1%.
+- Spin revealed a fixed cone inside the rotating spinner. Trimming the fuselage to the mount and moving the rotor 0.10 m aft left 0.089 m between the fixed tail and the blade plane.
+- The divided dorsal intake showed a flat back wall. Extending the maximum recess depth from about 0.38 m to 1.38 m and sloping the end preserved the divider with zero open edges.
+
 ## Dassault Mirage 2000 (MIR2)
 Tailless delta, single jet with paired side intakes. Illustrator EPS three-view and photos.
 - The drawing omitted the external stores. Adding the secondary features, including six stores, dropped front fit from 0.738 to 0.617 and triggered a halt despite zero build warnings. The owner cleared it after review.
