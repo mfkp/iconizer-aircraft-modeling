@@ -12,6 +12,9 @@
 
 - Check each embedded image against the uploader’s 4096 × 4096 limit. MIR2’s 3072 × 7440 atlas failed upload. Splitting it between detail strips, packing the panels side by side and remapping UVs produced a 4096 × 3740 texture that passed. Render both sides to check lettering and seams after repacking.
 
+- `publish_prepare` queues the session's own unpainted build. Painted GLBs were uploaded by hand on adsb.win (BOOM, MIR2, DUCE).
+- Finish the shape before painting. A geometry change needs a new download and a repaint, so keep the painter a script that finds its parts by position (DUCE).
+
 ## Before asking for approval (each step) and before submitting
 
 - [ ] Every wheel is round, separated and on the ground line.
