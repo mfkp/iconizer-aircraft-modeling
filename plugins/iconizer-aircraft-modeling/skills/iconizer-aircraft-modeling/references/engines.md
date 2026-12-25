@@ -45,13 +45,13 @@
 - Depth: the rotor base sits at world Z = -depth (`model_project` rotors section prints positions). Put the fan base 0.5-0.65 m behind the lip. Aft-mounted engines take a negative depth.
 - Spin and cones: `flip: true` lost the forward spinner cone on several models. Use `flip: false` on both rotors with opposite `direction` (+1 / -1), check both cones in oblique `model_view` focus renders after the cuts, and ask the human to check Spin. Pusher props use `flip: true` on both with opposite directions.
 - Fans are invisible until the inlet cuts exist; hiding nacelles to look is refused on fit grounds.
-- Props: `bladeOutline` in front-view pixels from the rotor centre for slim blades; start it inside the spinner. `trapezoid` ignores `tipRatio`; `paddle` ignores `chord`.
+- Props: `bladeOutline` for slim blades; start it inside the spinner. It takes absolute front-view pixels, not offsets from the rotor centre, and the blade can lie at any angle (DUCE). A vertical blade can rise above the fin and add to the measured height (2.59 m instead of 2.51 m), so park it near horizontal. `trapezoid` ignores `tipRatio`; `paddle` ignores `chord`.
 - Blades attach at the rotor's mount plane. With the spinner flush on a cowl face, 45 deg blades cut about 0.1 m into the face. Set `shaftLength` about 0.2 m with `shaftRadius` equal to `hubBaseRadius`: the shaft reads as the spinner's cylindrical back, still flush, and the blades move forward of the face. Shorten `capHeight` by the same amount to keep the spinner tip (DH8C).
 - For a tail-mounted pusher, end the fixed fuselage at the spinner mount. Remove any temporary cone when adding the rotor. Check the blade plane against both the fixed tail and the fin tips, then ask the owner to check Spin. The blade plane sat 0.089 m aft of the fixed tail on Q9 and 0.112 m aft on Q1. These distances depend on blade pitch and shape.
 
 ## Inlet cuts (step 6)
 
-- CSG `negative`, side and front traces only. Never give a CSG negative a top trace (B5: the icon subtracts it).
+- CSG `negative`, side and front traces only. A CSG negative does not need a top trace, and older builds subtracted it from the icon (B5).
 - Small openings cannot be round in CSG: under about 10 px tall, the 1.5 px simplification collapses round ends to single points (a hexagon). A chamfered rectangle is the best CSG shape. For a smooth oval or rounded-rectangle mouth use a NURBS `negative`, `loftAxis: z`, with a `loftProfile` (ellipse, or superellipse n 4 for a rounded rectangle; 24-32 points, Y flipped) and top + side rectangles. On DH8C the top trace lay inside the nacelle's plan and the `model_view` icon SVG was byte-identical before and after (no B5 notch); compare the icon each time.
 - Front circle sides: the most N with `r * (1 - cos(360/N)) > 1.5` px (r 19 px: 15; r 20.75 px: 16; r 38.5 px: 22). Denser circles simplify to rough polygons.
 - Side trace: from just ahead of the lip to a back wall behind the fan blades and ahead of the pylon start and any other part's face.

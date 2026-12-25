@@ -2,6 +2,14 @@
 
 Short notes from models that were built and published. Each is evidence from one session, not a universal rule: check before reusing coordinates or gains. The topic references hold the generalized rules. Newest first. Add new entries with `/iconizer-aircraft-modeling:add-finding`.
 
+## Bakeng Duce (DUCE)
+Fixed-gear parasol taildragger with two open cockpits. Low-resolution two-view raster (side and top), front view constructed from both and photos.
+- Temporary main gear and lift struts on their real lines kept step 3 front fit at 0.856. A single centre post would have dropped it from 0.936 to 0.731.
+- The main legs traced from the drawing looked about 0.35 m too long. Fitting a photo's camera to points on the airframe put the wheels 0.32-0.40 m higher than the model's, and the leg slope in a head-on photo agreed. The height went from 2.51 m to 2.16 m against a 2.10 m catalog value.
+- The same camera fit was used to project the photographed stripes onto the model, which placed them closely enough to match the photo from its own viewpoint.
+- The owner asked for deeper cowl inlets: 0.27 m showed the back wall from a front quarter view, 0.40 m did not.
+- The published textured GLB matched the local file byte for byte at 1,279,708 bytes and 13,924 triangles. Prop size, tyre size and Spin were not verified.
+
 ## MQ-1 Predator (Q1)
 
 Single pusher with two downward-canted fins and a vertical center fin. Dimensioned MQ-1B raster and photos.
@@ -143,4 +151,4 @@ Airbus DWGs (mm, 1:1), built in parallel by one agent each.
 ## P-180 Avanti (P180)
 Canard twin pusher, T-tail. No-gear clean drawing.
 - Gear composited from a low-res gear-down drawing. Pusher props `flip: true` with opposite directions, negative depth.
-- `retractable` gear did not keep stubs out of the icon; two negative parts with top traces placed above the model did (a deliberate B5 exploit, with the user's go-ahead).
+- `retractable` gear did not keep stubs out of the icon; two negative parts with top traces placed above the model did (a deliberate B5 exploit, with the user's go-ahead). This no longer works; see gear.md.
